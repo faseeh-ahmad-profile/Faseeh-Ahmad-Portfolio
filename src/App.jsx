@@ -1,10 +1,10 @@
-import './app.css';
+import './App.css'
 import { useTypewriter ,Cursor } from 'react-simple-typewriter'
 
 export default function App() {
   
   const [effectText] = useTypewriter({
-    words: ['Web Developer', 'Freelancer', 'Software Engeenier', 'Leet-Coder'],
+    words: ['C.E.O RTX Web Developer','Software Engeenier', 'Web Developer', 'Freelancer', 'Wordpress Developer', 'Leet-Coder','Student'],
     loop: {},
     typespeed:100,
     onLoopDone: () => console.log(`loop completed after 3 runs.`)
