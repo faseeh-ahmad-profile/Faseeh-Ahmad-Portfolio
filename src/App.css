@@ -1,0 +1,53 @@
+.custom-cursor {
+    cursor: url('img/untitled design.png'), auto;
+}
+.LinkedIn{
+    cursor: url(https://th.bing.com/th?id=ODLS.c1b94e26-52d8-4d85-8faf-a367583929ce&w=32&h=32&qlt=90&pcl=fffffc&o=6&pid=1.2), auto;
+}
+.Upwork{
+    cursor:url(https://th.bing.com/th?id=ODLS.98480459-91d7-461f-b5c7-7bff17c9b4d7&w=32&h=32&qlt=90&pcl=fffffc&o=6&pid=1.2), auto;
+}
+.Gmail{
+    cursor: url(https://th.bing.com/th?id=ODLS.112e55dc-4008-476c-bb39-88b4f8adb808&w=32&h=32&qlt=90&pcl=fffffc&o=6&pid=1.2), auto;
+}
+.cursor-dot{
+    cursor:url(img/c.png), auto;
+}
+.animate-by-out-in:hover{
+    animation-name: in-out;
+    animation-duration: 1s;
+    animation-delay: 0s;
+    width: 4px;
+} 
+.animate-by-out-in-L{
+    animation-name: in-out-first;
+    animation-duration: 1s;
+    animation-delay: 1s;
+    width: 8px;
+}
+.animate-by-out-in-U{
+    animation-name: in-out-first;
+    animation-duration: 1s;
+    animation-delay: 2s;
+    width: 8px;
+}
+.animate-by-out-in-G{
+    animation-name: in-out-first;
+    animation-duration: 1s;
+    animation-delay: 3s;
+    width: 8px;
+}
+/* The animation code  */
+@keyframes in-out {
+    0%   {width: 4px;}
+    45%  {width: 20px;}
+    100% {width: 112px;}
+  }
+
+@keyframes in-out-first {
+    0%   {width: 0px;}
+    30%  {width: 10px;}
+    40%  {width: 0px;}
+    76%  {width: 25px;}
+    100% {width: 0px;}
+  } 
